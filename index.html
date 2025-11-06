@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Todo List</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="todo-app">
+    <h1>My Todo List</h1>
+
+    
+    <input 
+      type="text" 
+      id="searchBox" 
+      class="search-box" 
+      placeholder=" Search tasks..."
+    />
+
+    
+    <input 
+      type="text" 
+      id="taskInput" 
+      class="task-input" 
+      placeholder=" Enter a new task..."
+    />
+
+    
+    <div class="btn-group">
+      <button id="addBtn" class="btn add-btn">Add Task</button>
+      <button id="clearBtn" class="btn clear-btn">Delete</button>
+    </div>
+
+    
+    <ul id="tasksList" class="tasks-list">
+      <li class="no-tasks">No tasks yet. Add one above!</li>
+    </ul>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
